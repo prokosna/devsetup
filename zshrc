@@ -1,6 +1,10 @@
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
+# >>> Custom (added): load shared env (same file as .bashrc) >>>
+[ -f "$HOME/.config/shell/env" ] && . "$HOME/.config/shell/env"
+# <<< Custom (added) <<<
+
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
