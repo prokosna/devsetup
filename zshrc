@@ -116,6 +116,3 @@ prompt_dir() {
   source ~/.oh-my-zsh/plugins/shrink-path/shrink-path.plugin.zsh
   prompt_segment blue $CURRENT_FG "$(shrink_path -f)"
 }
-
-# Python
-export PIP_REQUIRE_VIRTUALENV=true
