@@ -1,0 +1,17 @@
+# Host-local files that must never be published
+.env
+.env.*
+*.local
+*.local.json
+*.bak
+*.bak.*
+*.key
+*.pem
+dotfiles/shell/env
+agents/claude/settings.json
+.credentials.json
+
+# Runtime artifacts
+__pycache__/
+.venv/
+node_modules/

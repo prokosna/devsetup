@@ -1,0 +1,26 @@
+# Managed by devsetup (symlinked). Put host-specific lines in ~/.zshrc.local
+# and shared PATH/env in ~/.config/shell/env.
+
+[ -f "$HOME/.config/shell/env" ] && . "$HOME/.config/shell/env"
+
+export ZSH="$HOME/.oh-my-zsh"
+ZSH_THEME="agnoster"
+
+plugins=(
+  git
+  zsh-autosuggestions
+  shrink-path
+  zsh-syntax-highlighting
+  docker
+)
+
+source $ZSH/oh-my-zsh.sh
+
+# Prompt: shortened working directory
+prompt_dir() {
+  setopt prompt_subst
+  source ~/.oh-my-zsh/plugins/shrink-path/shrink-path.plugin.zsh
+  prompt_segment blue $CURRENT_FG "$(shrink_path -f)"
+}
+
+[ -f "$HOME/.zshrc.local" ] && . "$HOME/.zshrc.local"
